@@ -350,9 +350,10 @@ html:not(.js) .pause{display:none}
   .o-id>.tint,.o-resume>.tint,.o-id>.edge,.o-resume>.edge{left:48vw}
   .o-id .stand,.o-resume .stand{right:-1px;top:calc(var(--bar) + 5vh);bottom:auto;width:max(52vw + 2px,72vh);height:auto}
 }
-.o-profile{color:#f9e8e2}.o-profile .stand{right:max(4vw,calc((100vw - 1500px)/2))}
+.o-profile{color:#f9e8e2;background:#1d0302}.o-profile .stand{right:max(4vw,calc((100vw - 1500px)/2))}
+.o-friends{background:#e0b200}
 .o-friends .stand{height:138%;bottom:-46%;right:max(7vw,calc((100vw - 1400px)/2))}
-.o-restore{color:#fff}
+.o-restore{color:#fff;background:#4b4238}
 .o-restore .ba{position:absolute;right:max(var(--g),calc((100vw - 1640px)/2 + var(--g)));top:calc(var(--bar) + 4vh);bottom:7vh;height:auto;max-height:none;margin:0;z-index:6}
 .o-profile .btn,.o-restore .btn{border-color:currentColor}
 .o-profile .btn.solid,.o-restore .btn.solid{background:#fff;color:var(--ink);border-color:#fff}
