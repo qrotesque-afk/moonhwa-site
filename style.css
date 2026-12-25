@@ -75,7 +75,7 @@ h2{font-size:clamp(2.7rem,7.4vw,6.6rem)}
 .cap{position:absolute;right:var(--g);bottom:22px;font-size:.95rem;font-weight:600;text-underline-offset:5px}
 .hero-copy{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px 48px;padding:26px var(--g) 28px}
 .hero h1{font-size:clamp(1.95rem,3.3vw,3.1rem);line-height:1.16}
-.hero-copy p{max-width:17em;color:var(--soft);text-wrap:balance}
+.hero-copy p{max-width:20em;color:var(--soft);text-wrap:balance}
 @media(max-width:860px){
   .word{align-items:flex-start;padding-top:10px;padding-inline:14px;font-size:calc((100vw - 28px)/3.44);justify-content:space-between}
   .s-yellow .sitter{--h:108%;--b:-26%}.s-red .sitter{--h:89%;--b:-8%}.s-white .sitter{--h:84%;--b:-6%}
@@ -127,6 +127,83 @@ h2{font-size:clamp(2.7rem,7.4vw,6.6rem)}
   .swatches i,.swatches [aria-pressed=true] i{width:100%;height:36px}
 }
 
+/* 촬영하는 사람 */
+.master{background:#150202;color:#f6e6e0;overflow:hidden}
+.lead{display:grid;grid-template-columns:47vw 1fr;align-items:end}
+.lead figure{align-self:stretch;position:relative;min-height:88vh}
+.lead img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:32% 40%;-webkit-mask:linear-gradient(90deg,#000 62%,transparent),linear-gradient(#000 74%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#000 62%,transparent),linear-gradient(#000 74%,transparent);mask-composite:intersect}
+.lead>div{padding:clamp(70px,9vw,140px) var(--g) clamp(50px,6vw,90px) 0;position:relative}
+.lead h2{font-size:clamp(2.7rem,6.3vw,6rem);margin-left:-9vw}
+.lead p{margin-top:26px;max-width:26em;font-size:1.08rem}
+.lead dl{margin-top:clamp(34px,4vw,60px);display:grid;gap:26px}
+.lead dl div{display:grid;grid-template-columns:clamp(96px,10vw,160px) 1fr;gap:18px;align-items:baseline}
+.lead dt{font-weight:800;font-size:clamp(1.9rem,3.3vw,3.1rem);letter-spacing:-.05em;line-height:1;color:var(--yellow);font-variant-numeric:tabular-nums}
+.lead dd{color:#d4aca1;font-size:.98rem;line-height:1.6}
+.lead dd b{display:block;color:#fff;font-size:clamp(1.12rem,1.6vw,1.45rem);line-height:1.35;letter-spacing:-.03em;margin-bottom:3px}
+.pano{overflow:hidden}.pano img{height:clamp(230px,44vw,620px);width:auto;max-width:none;min-width:100vw;object-fit:cover}
+.proofs{display:grid;grid-template-columns:7fr 5fr;gap:clamp(18px,3vw,48px) clamp(18px,4vw,72px);padding-top:14px;align-items:end}
+.cap1,.proofs figcaption,.wall figcaption{font-size:.95rem;color:#d4aca1}
+.cap1{grid-column:1/-1;margin-bottom:clamp(20px,4vw,56px)}
+.proofs img{width:100%}.proofs figcaption{margin-top:12px}
+.works{padding-block:clamp(80px,10vw,160px)}
+.master h3{font-size:clamp(1.9rem,4.4vw,4rem);font-weight:800;letter-spacing:-.045em;line-height:1.14}
+.wall{display:grid;grid-template-columns:539fr 231fr;gap:clamp(26px,4vw,64px) clamp(18px,4vw,64px);margin-top:clamp(36px,5vw,72px);align-items:end}
+.wall figure:nth-child(3){grid-row:2;grid-column:1}
+.wall img{width:100%;box-shadow:0 0 0 1px #5a3a33,0 26px 60px rgb(0 0 0/.7)}
+.wall figcaption{margin-top:16px;color:#fff;font-weight:600;line-height:1.45}.wall small{display:block;font-size:.86rem;font-weight:400;color:#d4aca1}
+.more{margin-top:clamp(50px,6vw,90px);columns:2;column-gap:clamp(24px,5vw,90px)}
+.more li{padding:7px 0;break-inside:avoid}
+@media(max-width:860px){
+  .lead{grid-template-columns:1fr}.lead figure{min-height:0;aspect-ratio:1/1.02}
+  .lead img{object-position:30% 50%;-webkit-mask:linear-gradient(#000 66%,transparent);mask:linear-gradient(#000 66%,transparent)}
+  .lead>div{padding:0 var(--g) 54px;margin-top:-74px}.lead h2{margin-left:0}
+  .proofs{grid-template-columns:1fr}.her{width:62%;margin-left:auto}
+  .wall{grid-template-columns:1fr 1fr;gap:30px 16px}.wall figure:nth-child(1){grid-column:1/-1}.wall figure:nth-child(3){grid-column:1/-1;grid-row:3}
+  .wall figure:nth-child(2){grid-column:1;grid-row:2}.wall figure:nth-child(4){grid-column:2;grid-row:2}
+  .more{columns:1}
+}
+
+/* 가족 */
+.family{padding-top:clamp(100px,13vw,200px)}
+.concept{margin-top:clamp(36px,5vw,72px);height:min(86vh,60vw);background:#e4e5e8}
+.concept .scene:not(:first-child){visibility:hidden}
+.concept img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.picker{padding-top:clamp(20px,2.4vw,34px)}
+.names{display:flex;flex-wrap:wrap;gap:0 clamp(16px,2.3vw,38px);margin-left:-4px}
+.names button{font:inherit;font-weight:800;font-size:clamp(1.42rem,2.75vw,2.7rem);letter-spacing:-.05em;line-height:1.2;color:#a3a7b0;background:none;border:0;padding:6px 4px;min-height:44px;cursor:pointer;transition:color .2s}
+.names [aria-pressed=true]{color:var(--ink)}
+@media(hover:hover){.names button:hover{color:var(--ink)}}
+.desc{margin-top:12px;font-size:1.08rem;min-height:1.8em}
+.pause{font:inherit;font-size:.9rem;font-weight:600;color:var(--soft);background:none;border:0;padding:8px 4px 8px 0;min-height:44px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+html:not(.js) .pause{display:none}
+.everyone{margin-top:clamp(70px,9vw,140px);overflow:hidden;aspect-ratio:16/9;background:#ececee}
+.everyone img{width:100%;height:100%;object-fit:cover;object-position:50% 62%;transform-origin:51% 47%}
+.family h3,.hung h3{font-size:clamp(2.1rem,5vw,4.6rem);font-weight:800;letter-spacing:-.05em;line-height:1.12}
+.many{display:grid;grid-template-columns:7fr 5fr;gap:24px clamp(20px,4vw,72px);align-items:center;padding-block:clamp(36px,5vw,80px) clamp(90px,11vw,170px)}
+.many img{width:100%}
+@media(max-width:860px){.concept{height:auto;aspect-ratio:3/2.12}.everyone{aspect-ratio:5/4}.many{grid-template-columns:1fr}.names{gap:0 14px}}
+
+/* 디지털 헤어·메이크업 — 민트색은 경성 가족사진의 벽 */
+.glow{background:#a5c5bd}
+.glow .wrap{display:grid;grid-template-columns:8fr 5fr;gap:clamp(26px,4vw,60px) clamp(24px,5vw,90px);padding-block:clamp(80px,10vw,150px);align-items:end}
+.glow h2{grid-column:1/-1}
+.ba.wide{aspect-ratio:3/2;margin:14px}
+.glow-copy .price{font-size:clamp(1.55rem,2.5vw,2.3rem);line-height:1.25;margin-bottom:18px}
+.glow-copy p+p:not(.sub){margin-top:14px}.glow-copy .sub{margin-top:20px;color:#33413d}
+@media(max-width:860px){.glow .wrap{grid-template-columns:1fr}.ba.wide{margin:8px}}
+
+/* 벽에 걸린 액자 */
+.hung{background:linear-gradient(#dfe1e4,#eceded 70%)}
+.hung .wrap{display:grid;grid-template-columns:7fr 5fr;gap:clamp(40px,6vw,110px);align-items:center;padding-block:clamp(80px,10vw,150px)}
+.room{display:grid;place-items:center}
+.frame{width:min(100%,680px);padding:clamp(14px,2.6vw,34px);background:linear-gradient(135deg,#6b4a33,#4a3121 45%,#5c3f2b);box-shadow:inset 0 0 0 2px #7d5a41,inset 0 0 14px rgb(0 0 0/.5),0 3px 4px rgb(0 0 0/.25),0 38px 60px -14px rgb(32 34 40/.5);transform-origin:50% -4%}
+.frame img{width:100%;aspect-ratio:40/34;object-fit:cover;object-position:46% 30%;box-shadow:0 0 0 clamp(3px,.5vw,6px) #d9c9a8}
+.hung ul{margin:26px 0;display:grid;gap:8px}
+.facts div{display:grid;grid-template-columns:6.4em 1fr;gap:16px;padding:7px 0}
+.facts dt{font-weight:700}
+.hung .actions{margin-top:26px}
+@media(max-width:860px){.hung .wrap{grid-template-columns:1fr}.frame{width:92%}}
+
 /* 프로필 */
 .intro{display:grid;grid-template-columns:7fr 5fr;gap:18px 40px;align-items:end}
 .intro p{max-width:27em}.intro .price{margin-top:16px}
@@ -167,22 +244,6 @@ h2{font-size:clamp(2.7rem,7.4vw,6.6rem)}
   .set img,.set:nth-child(odd) img{height:auto;width:78vw}
 }
 
-/* 가족 */
-.family{padding-top:clamp(100px,13vw,200px)}
-.everyone{margin-top:clamp(36px,5vw,72px);overflow:hidden;aspect-ratio:16/9;background:#ececee}
-.everyone img{width:100%;height:100%;object-fit:cover;object-position:50% 58%;transform-origin:51% 47%}
-.fam-grid{display:grid;grid-template-columns:7fr 5fr;gap:clamp(14px,2vw,32px) clamp(20px,4vw,72px);padding-block:clamp(14px,2vw,32px) clamp(100px,12vw,180px);align-items:start}
-.f1{margin-left:calc(var(--g)*-1)}.f1 img{width:100%}
-.f2{grid-row:1/3;grid-column:2;margin-top:clamp(40px,9vw,150px)}.f2 img{width:100%}
-.facts div{display:grid;grid-template-columns:6.4em 1fr;gap:16px;padding:9px 0}
-.facts dt{font-weight:700}
-.fam-grid .facts{padding-top:22px;max-width:36em}
-@media(max-width:860px){
-  .everyone{aspect-ratio:5/4}
-  .fam-grid{display:block;padding-top:0}.f1{margin-inline:calc(var(--g)*-1)}.f2{margin:14px 0 0 22vw;margin-right:calc(var(--g)*-1)}
-  .fam-grid .facts{padding-top:34px}
-}
-
 /* 복원 */
 .restore{background:var(--taupe);color:#fff}
 .restore .wrap{display:grid;grid-template-columns:minmax(0,46vw) 1fr;gap:clamp(28px,5.5vw,100px);align-items:center;padding-block:clamp(60px,7vw,110px)}
@@ -210,16 +271,14 @@ h2{font-size:clamp(2.7rem,7.4vw,6.6rem)}
 .lights p{position:absolute;left:var(--g);bottom:clamp(28px,5vw,72px);font:400 clamp(2.5rem,7vw,6.6rem)/1.16 'Song Myung','Nanum Myeongjo',serif;letter-spacing:-.05em;text-shadow:0 0 50px rgb(18 8 3/.75)}
 @media(max-width:860px){.lights figure{height:auto;aspect-ratio:5/4.4}.lights p{position:static;padding:26px var(--g) 64px}}
 
-/* 소개 */
-.about{background:var(--red);color:#fbeee9}
-.about .wrap{display:grid;grid-template-columns:7fr 5fr;gap:clamp(36px,6vw,110px) clamp(24px,5vw,90px);padding-block:clamp(90px,11vw,170px)}
-.about h2{grid-column:1/-1;font-size:clamp(2.35rem,6.2vw,5.6rem)}
-.prose{max-width:33em;font-size:1.06rem;line-height:1.85}.prose p+p{margin-top:1.1em}
-.creds{display:grid;gap:18px;align-content:start}
-.creds small{display:block;font-size:.92rem;color:#dbaea3}
-.creds span{line-height:1.5;display:block}
-.creds .big{margin-bottom:10px}.creds .big span{font-weight:800;font-size:clamp(1.4rem,2.2vw,2rem);letter-spacing:-.035em;line-height:1.25;margin-bottom:6px}
-@media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
+/* 옛날이야기: 현상액 속에서 사진이 떠오르듯 */
+.about{background:var(--grey)}
+.about .wrap{display:grid;grid-template-columns:4fr 4fr 4fr;gap:clamp(16px,2.4vw,40px);padding-block:clamp(90px,11vw,170px);align-items:start}
+.about h2{grid-column:1/-1;font-size:clamp(2.35rem,6.2vw,5.6rem);margin-bottom:clamp(20px,3vw,48px)}
+.about img{width:100%}.o1{grid-row:2/4}
+.about .prose{grid-column:2/-1;display:grid;grid-template-columns:1fr 1fr;gap:16px clamp(16px,2.4vw,40px);padding-top:10px}
+.prose p:last-child{grid-column:1/-1}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr 1fr;gap:12px}.o1{grid-column:1/-1;grid-row:auto;width:78%}.about .prose{grid-column:1/-1;display:block;padding-top:20px}.prose p+p{margin-top:1em}}
 
 /* 질문 */
 .faq{display:grid;grid-template-columns:5fr 7fr;gap:28px 40px;padding-block:clamp(90px,12vw,180px)}
