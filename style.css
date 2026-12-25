@@ -410,10 +410,6 @@ html:not(.js) .pause{display:none}
 .pair .ai{top:14px;bottom:auto}
 @media(max-width:860px){.pair{grid-template-columns:1fr}.pair article{height:128vw}}
 
-.say{display:grid;grid-template-columns:6fr 6fr;gap:28px clamp(24px,5vw,90px);padding-block:clamp(90px,11vw,170px)}
-.say p+p{margin-top:1.1em}.say .big{margin-top:1.4em}.say p:not(.big){font-size:1.08rem;max-width:32em}
-@media(max-width:860px){.say{grid-template-columns:1fr}}
-
 .ready{background:var(--grey)}
 .ready .wrap{display:grid;grid-template-columns:5fr 7fr;gap:28px clamp(24px,5vw,90px);padding-block:clamp(80px,10vw,150px)}
 .ready ol{padding-left:1.5em;font-size:1rem;display:grid;gap:clamp(20px,2.4vw,32px)}
